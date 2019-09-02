@@ -14,6 +14,14 @@
 
 [Team 4](https://github.com/paceuniversity/cs389f2019team4/wiki)
 
+[Team 5](https://github.com/paceuniversity/cs389f2019team5/wiki)
+
+[Team 6](https://github.com/paceuniversity/cs389f2019team6/wiki)
+
+[Team 7](https://github.com/paceuniversity/cs389f2019team7/wiki)
+
+[Team 8](https://github.com/paceuniversity/cs389f2019team8/wiki)
+
 ## Rubrics
 
 [Rubrics for project evaluation](http://csis.pace.edu/~scharff/cs3892019/CS389_Rubric_v4_May_2018-forstudents.xlsx)
