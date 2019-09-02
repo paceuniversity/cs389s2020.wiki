@@ -6,21 +6,21 @@
 
 ## Projects
 
-[Team 1](https://github.com/paceuniversity/cs389f2019team1/wiki)
+[Team 1](https://github.com/paceuniversity/cs389s2020team1/wiki)
 
-[Team 2](https://github.com/paceuniversity/cs389f2019team2/wiki)
+[Team 2](https://github.com/paceuniversity/cs389s2020team2/wiki)
 
-[Team 3](https://github.com/paceuniversity/cs389f2019team3/wiki)
+[Team 3](https://github.com/paceuniversity/cs389s20202team3/wiki)
 
-[Team 4](https://github.com/paceuniversity/cs389f2019team4/wiki)
+[Team 4](https://github.com/paceuniversity/cs389s2020team4/wiki)
 
-[Team 5](https://github.com/paceuniversity/cs389f2019team5/wiki)
+[Team 5](https://github.com/paceuniversity/cs389s2020team5/wiki)
 
-[Team 6](https://github.com/paceuniversity/cs389f2019team6/wiki)
+[Team 6](https://github.com/paceuniversity/cs389s2020team6/wiki)
 
-[Team 7](https://github.com/paceuniversity/cs389f2019team7/wiki)
+[Team 7](https://github.com/paceuniversity/cs389s2020team7/wiki)
 
-[Team 8](https://github.com/paceuniversity/cs389f2019team8/wiki)
+[Team 8](https://github.com/paceuniversity/cs389s2020team8/wiki)
 
 ## Rubrics
 
